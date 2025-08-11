@@ -1,0 +1,41 @@
+#hire-me {
+  padding: 40px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+#hire-me h2 {
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.hire-details {
+  margin-bottom: 20px;
+}
+
+.hire-details a {
+  color: #006644;
+  text-decoration: none;
+}
+
+form input, form textarea {
+  width: 100%;
+  max-width: 500px;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+form button {
+  background: #006644;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+form button:hover {
+  background: #004d33;
+}
